@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+
+{% load i18n %}
+
+{% block title %} {% trans "Post" %} {{ post.topic }}{% endblock %}
+
+{% block content %}
+<section class="post">
+    <h2> {% trans "Topic:" %} {{ post.topic }}</h2>
+    <p><strong> {% trans "Text:" %} </strong>{{ post.text }}</p>
+    <p><strong> {% trans "Author:" %} </strong> {{ post.author }}</p>
+    <p><strong> {% trans "Date:" %} </strong> {{ post.date }}</p>
+</section>
+
+<form method="POST" action="{% url 'toggle_favorite' post.id %}">
+    {% csrf_token %}
+
+    <div class="fav_button">
+        {% if user in post.favorites.all %}
+        <button type="submit">{% trans 'Remove from favorites' %} </button>
+        {% else %}
+        <button type="submit">{% trans 'Add to favorites' %}</button>
+        {% endif %}
+    </div>
+
+</form>
+
+<!-- Форма добавления комментария к посту -->
+<section class="comment-add-form">
+    <h3> {% trans "Add comment" %} </h3>
+    <form method="POST" action="{% url 'add_comment' post.id %}">
+        {% csrf_token %}
+        <textarea name="text" rows="2" maxlength="5000" required placeholder="{% trans 'Your comment' %}"></textarea>
+        <input type="hidden" name="parent_comment" value="">
+        <button type="submit"> {% trans "Send" %}</button>
+    </form>
+</section>
+
+<section class="comments">
+    <h3> {% trans "Comments:" %} </h3>
+    {% if comments %}
+    <ul>
+        {% for comment in comments %}
+        {% if not comment.parent_comment %}
+        {% include "comment_item.html" with comment=comment indent=0 %}
+        {% endif %}
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p> {% trans "No comments." %} </p>
+    {% endif %}
+</section>
+
+
+<script>
+    function toggleReplyForm(commentId) {
+        const form = document.getElementById('reply-form-' + commentId);
+        if (!form) return;
+
+        const isHidden = window.getComputedStyle(form).display === 'none';
+        form.style.display = isHidden ? 'block' : 'none';
+    }
+
+    // Автоувеличение textarea по мере ввода
+    document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll("textarea").forEach(function (t) {
+            t.addEventListener("input", function () {
+                this.style.height = 'auto';
+                this.style.height = this.scrollHeight + 'px';
+            });
+            t.style.height = t.scrollHeight + 'px';
+        });
+    });
+</script>
+
+{% endblock %}
+
+
+

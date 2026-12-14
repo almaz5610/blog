@@ -1,0 +1,29 @@
+{% load i18n %}
+
+<li>
+    <div class="comment-box">
+        <p><strong>{{ comment.author }}:</strong> {{ comment.text }}</p>
+        <small>{{ comment.date|date:"d.m.Y H:i" }}</small>
+
+        <button type="button" onclick="toggleReplyForm({{ comment.id }})"> {% trans "Answer" %}</button>
+
+        <div id="reply-form-{{ comment.id }}" class="comment-form">
+            <form method="POST" action="{% url 'add_comment' post.id %}">
+                {% csrf_token %}
+                <input type="hidden" name="parent_comment" value="{{ comment.id }}">
+                <textarea name="text" rows="2" maxlength="5000" required placeholder="{% trans 'Your comment' %}"></textarea>
+                <button type="submit"> {% trans "Send" %}</button>
+            </form>
+        </div>
+    </div>
+
+    {% if comment.replies.all %}
+    <div class="replies">
+        <ul>
+            {% for reply in comment.replies.all %}
+            {% include "comment_item.html" with comment=reply %}
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+</li>

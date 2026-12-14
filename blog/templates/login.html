@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% load i18n %}
+
+{% block title %} {% trans "Authorization / Registration" %} {% endblock %}
+
+{% block content %}
+
+
+<div class="switch-buttons">
+    <button type="button" onclick="showLogin()"> <h3> {% trans "Authorization" %} </h3> </button>
+    <button type="button" onclick="showRegister()"> <h3> {% trans "Registration" %} </h3> </button>
+</div>
+
+<!-- Авторизация -->
+<div id="login_panel" class="panel active">
+    <form method="post">
+        {% csrf_token %}
+        {{ login_form.as_p }}
+        <button type="submit" name="login_btn"> {% trans "Log in" %} </button>
+    </form>
+</div>
+
+<div id="register_panel" class="panel">
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ register_form.as_p }}
+        <button type="submit" name="register_btn"> {% trans "Register" %} </button>
+    </form>
+</div>
+
+<script>
+    function showLogin() {
+        document.getElementById("login_panel").classList.add("active");
+        document.getElementById("register_panel").classList.remove("active");
+    }
+
+    function showRegister() {
+        document.getElementById("register_panel").classList.add("active");
+        document.getElementById("login_panel").classList.remove("active");
+    }
+</script>
+
+{% endblock %}

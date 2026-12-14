@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% load i18n %}
+
+{% block title %} {% trans "Home" %} {% endblock %}
+
+{% block content %}
+    {% for post in posts %}
+    <section class="post-preview">
+        <h2>{{ post.topic|truncatechars:100 }}</h2>
+        <p>{{ post.text|truncatechars:70 }}</p>
+        <p><strong> {% trans "Author:" %} </strong> {{ post.author }}</p>
+        <p><strong> {% trans "Date:" %} </strong> {{ post.date }}</p>
+
+        <a href="{% url 'post' post.id %}"> {% trans "Open the post" %} </a>
+    </section>
+    {% empty %}
+    <p class="center"> {% trans "There are no posts." %} </p>
+    {% endfor %}
+{% endblock %}

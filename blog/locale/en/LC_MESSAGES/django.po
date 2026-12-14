@@ -1,0 +1,228 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-30 13:06+0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\blog\forms.py:7 .\blog\forms.py:11 .\blog\templates\profile.html:22
+msgid "Login:"
+msgstr ""
+
+#: .\blog\forms.py:8 .\blog\forms.py:12
+msgid "Password"
+msgstr ""
+
+#: .\blog\forms.py:13
+msgid "Confirm password"
+msgstr ""
+
+#: .\blog\forms.py:14
+msgid "Mail"
+msgstr ""
+
+#: .\blog\forms.py:15
+msgid "Nickname"
+msgstr ""
+
+#: .\blog\forms.py:16 .\blog\templates\profile.html:12
+msgid "Avatar"
+msgstr ""
+
+# Profile picture12
+#: .\blog\forms.py:19
+msgid "Date of birth"
+msgstr ""
+
+#: .\blog\forms.py:30
+msgid "Date of birth can't be in the future."
+msgstr ""
+
+#: .\blog\forms.py:38
+msgid "Passwords don't match."
+msgstr ""
+
+#: .\blog\forms.py:46 .\blog\templates\create_post.html:22
+msgid "Topic"
+msgstr ""
+
+#: .\blog\forms.py:47 .\blog\templates\create_post.html:25
+msgid "Text"
+msgstr ""
+
+#: .\blog\forms.py:56 .\blog\templates\comment_item.html:14
+#: .\blog\templates\post.html:33
+msgid "Your comment"
+msgstr ""
+
+#: .\blog\models.py:10
+msgid "Male"
+msgstr ""
+
+#: .\blog\models.py:11
+msgid "Female"
+msgstr ""
+
+#: .\blog\models.py:12
+msgid "Other"
+msgstr ""
+
+#: .\blog\models.py:22
+msgid "Gender"
+msgstr ""
+
+#: .\blog\templates\base.html:9 .\blog\templates\base.html:18
+msgid "Blog"
+msgstr ""
+
+#: .\blog\templates\base.html:20 .\blog\templates\favorites.html:5
+#: .\blog\templates\home.html:5
+msgid "Home"
+msgstr ""
+
+#: .\blog\templates\base.html:21
+msgid "New post"
+msgstr ""
+
+#: .\blog\templates\base.html:23
+msgid "Favorites"
+msgstr ""
+
+#: .\blog\templates\base.html:24 .\blog\templates\base.html:26
+#: .\blog\templates\profile.html:6
+msgid "Profile"
+msgstr ""
+
+#: .\blog\templates\base.html:52
+msgid "© 2026 Suyumbaev Almaz"
+msgstr ""
+
+#: .\blog\templates\comment_item.html:8
+msgid "Answer"
+msgstr ""
+
+#: .\blog\templates\comment_item.html:15 .\blog\templates\post.html:35
+msgid "Send"
+msgstr ""
+
+#: .\blog\templates\create_post.html:19
+msgid "Create post"
+msgstr ""
+
+#: .\blog\templates\create_post.html:36
+msgid "Publish"
+msgstr ""
+
+#: .\blog\templates\favorites.html:12 .\blog\templates\home.html:12
+#: .\blog\templates\post.html:11
+msgid "Author:"
+msgstr ""
+
+#: .\blog\templates\favorites.html:13 .\blog\templates\home.html:13
+#: .\blog\templates\post.html:12
+msgid "Date:"
+msgstr ""
+
+#: .\blog\templates\favorites.html:15 .\blog\templates\home.html:15
+msgid "Open the post"
+msgstr ""
+
+#: .\blog\templates\favorites.html:18 .\blog\templates\home.html:18
+msgid "There are no posts."
+msgstr ""
+
+#: .\blog\templates\login.html:5
+msgid "Authorization / Registration"
+msgstr ""
+
+#: .\blog\templates\login.html:80
+msgid "Authorization"
+msgstr ""
+
+#: .\blog\templates\login.html:81
+msgid "Registration"
+msgstr ""
+
+#: .\blog\templates\login.html:89
+msgid "Log in"
+msgstr ""
+
+#: .\blog\templates\login.html:97
+msgid "Register"
+msgstr ""
+
+#: .\blog\templates\post.html:5
+msgid "Post"
+msgstr ""
+
+#: .\blog\templates\post.html:9
+msgid "Topic:"
+msgstr ""
+
+#: .\blog\templates\post.html:10
+msgid "Text:"
+msgstr ""
+
+#: .\blog\templates\post.html:20
+msgid "Remove from favorites"
+msgstr ""
+
+#: .\blog\templates\post.html:22
+msgid "Add to favorites"
+msgstr ""
+
+#: .\blog\templates\post.html:30
+msgid "Add comment"
+msgstr ""
+
+#: .\blog\templates\post.html:40
+msgid "Comments:"
+msgstr ""
+
+#: .\blog\templates\post.html:50
+msgid "No comments."
+msgstr ""
+
+#: .\blog\templates\profile.html:16
+msgid "No avatar"
+msgstr ""
+
+#: .\blog\templates\profile.html:23
+msgid "Mail:"
+msgstr ""
+
+#: .\blog\templates\profile.html:24
+msgid "Gender:"
+msgstr ""
+
+#: .\blog\templates\profile.html:25
+msgid "Date of birth:"
+msgstr ""
+
+#: .\blog\templates\profile.html:26
+msgid "Registration date:"
+msgstr ""
+
+#: .\blog\templates\profile.html:29
+msgid "About: "
+msgstr ""
+
+#: .\blog\templates\profile.html:44
+msgid "Log out"
+msgstr ""
+
+#~ msgid "Picture"
+#~ msgstr "pic"

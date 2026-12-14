@@ -1,0 +1,249 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-07 15:47+0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: .\forms.py:7 .\forms.py:11 .\templates\profile.html:22
+msgid "Login:"
+msgstr "Логин:"
+
+#: .\forms.py:8 .\forms.py:12
+msgid "Password"
+msgstr "Пароль"
+
+#: .\forms.py:13
+msgid "Confirm password"
+msgstr "Подтвердите пароль"
+
+#: .\forms.py:14
+msgid "Mail"
+msgstr "Почта"
+
+#: .\forms.py:15
+msgid "Nickname"
+msgstr "Никнейм"
+
+#: .\forms.py:16 .\templates\profile.html:12
+msgid "Avatar"
+msgstr "Аватар"
+
+#: .\forms.py:19
+msgid "Date of birth"
+msgstr "Дата рождения"
+
+#: .\forms.py:30
+msgid "Date of birth can't be in the future."
+msgstr "Дата рождения не может быть в будущем."
+
+#: .\forms.py:38
+msgid "Passwords don't match."
+msgstr "Пароли не совпадают."
+
+#: .\forms.py:46 .\templates\create_post.html:12
+msgid "Topic"
+msgstr "Тема"
+
+#: .\forms.py:47 .\templates\create_post.html:15
+msgid "Text"
+msgstr "Текст"
+
+#: .\forms.py:56 .\templates\comment_item.html:14 .\templates\post.html:33
+msgid "Your comment"
+msgstr "Ваш комментарий"
+
+#: .\models.py:10
+msgid "Male"
+msgstr "Мужской"
+
+#: .\models.py:11
+msgid "Female"
+msgstr "Женский"
+
+#: .\models.py:12
+msgid "Other"
+msgstr "Другое"
+
+#: .\models.py:22
+msgid "Gender"
+msgstr "Пол:"
+
+#: .\templates\base.html:9
+msgid "Blog"
+msgstr "Блог"
+
+#: .\templates\base.html:18
+msgid "Social Media"
+msgstr "Социальная сеть"
+
+#: .\templates\base.html:20 .\templates\favorites.html:5
+#: .\templates\home.html:5
+msgid "Home"
+msgstr "Главная"
+
+#: .\templates\base.html:21
+msgid "New post"
+msgstr "Новый пост"
+
+#: .\templates\base.html:22
+msgid "Favorites"
+msgstr "Избранное"
+
+#: .\templates\base.html:24 .\templates\base.html:26 .\templates\profile.html:6
+msgid "Profile"
+msgstr "Профиль"
+
+#: .\templates\base.html:45
+msgid "© 2026 Suyumbaev Almaz"
+msgstr "© 2026 Суюмбаев Алмаз"
+
+#: .\templates\comment_item.html:8
+msgid "Answer"
+msgstr "Ответить"
+
+#: .\templates\comment_item.html:15 .\templates\post.html:35
+msgid "Send"
+msgstr "Отправить"
+
+#: .\templates\create_post.html:9
+msgid "Create post"
+msgstr "Создать пост"
+
+#: .\templates\create_post.html:18
+msgid "Publish"
+msgstr "Опубликовать"
+
+#: .\templates\favorites.html:12 .\templates\home.html:12
+#: .\templates\post.html:11
+msgid "Author:"
+msgstr "Автор:"
+
+#: .\templates\favorites.html:13 .\templates\home.html:13
+#: .\templates\post.html:12
+msgid "Date:"
+msgstr "Дата:"
+
+#: .\templates\favorites.html:15 .\templates\home.html:15
+msgid "Open the post"
+msgstr "Открыть пост"
+
+#: .\templates\favorites.html:18 .\templates\home.html:18
+msgid "There are no posts."
+msgstr "Постов нет."
+
+#: .\templates\login.html:5
+msgid "Authorization / Registration"
+msgstr "Авторизация / Регистрация"
+
+#: .\templates\login.html:11
+msgid "Authorization"
+msgstr "Авторизация"
+
+#: .\templates\login.html:12
+msgid "Registration"
+msgstr "Регистрация"
+
+#: .\templates\login.html:20
+msgid "Log in"
+msgstr "Войти"
+
+#: .\templates\login.html:28
+msgid "Register"
+msgstr "Зарегистрироваться"
+
+#: .\templates\post.html:5
+msgid "Post"
+msgstr "Пост"
+
+#: .\templates\post.html:9
+msgid "Topic:"
+msgstr "Тема:"
+
+#: .\templates\post.html:10
+msgid "Text:"
+msgstr "Текст:"
+
+#: .\templates\post.html:20
+msgid "Remove from favorites"
+msgstr "Убрать из избранного"
+
+#: .\templates\post.html:22
+msgid "Add to favorites"
+msgstr "Добавить в избранное"
+
+#: .\templates\post.html:30
+msgid "Add comment"
+msgstr "Добавить комментарий"
+
+#: .\templates\post.html:40
+msgid "Comments:"
+msgstr "Комментарии:"
+
+#: .\templates\post.html:50
+msgid "No comments."
+msgstr "Нет комментариев."
+
+#: .\templates\profile.html:16
+msgid "No avatar"
+msgstr "Нет аватара"
+
+#: .\templates\profile.html:23
+msgid "Mail:"
+msgstr "Почта:"
+
+#: .\templates\profile.html:24
+msgid "Gender:"
+msgstr "Пол:"
+
+#: .\templates\profile.html:25
+msgid "Date of birth:"
+msgstr "Дата рождения:"
+
+#: .\templates\profile.html:26
+msgid "Registration date:"
+msgstr "Дата регистрации:"
+
+#: .\templates\profile.html:29
+msgid "About: "
+msgstr "О себе:"
+
+#: .\templates\profile.html:34
+msgid "Log out"
+msgstr "Выйти"
+
+#~ msgid "Writing blog"
+#~ msgstr "Писательский блог"
+
+#~ msgid "Your comment..."
+#~ msgstr "Ваш комментарий..."
+
+#~ msgid "Likes:"
+#~ msgstr "Лайки:"
+
+#~ msgid "Dislikes:"
+#~ msgstr "Дизлайки:"
+
+#~ msgid "Views:"
+#~ msgstr "Просмотры:"
+
+#~ msgid "Subscriptions:"
+#~ msgstr "Подписки:"
+
+#~ msgid "No subscriptions"
+#~ msgstr "Нет подписок"

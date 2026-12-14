@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% load i18n %}
+
+{% block content %}
+<div class="post-create">
+    <form method="POST" enctype="multipart/form-data">
+        <h2> {% trans "Create post" %} </h2>
+        {% csrf_token %}
+
+        <label> {% trans "Topic" %} </label>
+        {{ form.topic }}
+
+        <label> {% trans "Text" %} </label>
+        {{ form.text }}
+
+        <button type="submit"> {% trans "Publish" %} </button>
+    </form>
+</div>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    var textareas = document.querySelectorAll("textarea");
+    for(var i=0;i<textareas.length;i++){
+        var t = textareas[i];
+        t.addEventListener("input", function(){
+            this.style.height = 'auto';
+            this.style.height = this.scrollHeight+'px';
+        });
+        t.style.height = t.scrollHeight+'px';
+    }
+});
+</script>
+{% endblock %}
